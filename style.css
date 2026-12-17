@@ -1,0 +1,5 @@
+html{color-scheme:dark}body{margin:0;background:#17121e;color:#f6efff;font:1rem/1.65 system-ui,sans-serif}
+header{background:#251a35;border-bottom:1px solid #6d5086}nav,main{max-width:48rem;margin:auto;padding:1rem 1.5rem}
+nav{display:flex;gap:1.5rem;flex-wrap:wrap}a{color:#ffd07a}a:focus-visible{outline:2px solid #ffd07a;outline-offset:4px}
+h1{font-size:clamp(2rem,7vw,3rem);line-height:1.15}h2{font-size:1.35rem}
+.skip:not(:focus){position:absolute;left:-10000px}
